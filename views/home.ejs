@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Blog</title>
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Welcome to My BlogSite</h1>
+    <p>
+
+    <span>Write</span> 
+    <span>Share </span>
+    <span>Improve</span>
+    
+    </p>
+</header>
+
+<main>
+
+    <section>
+    <h2>Create Your Own Blog</h2>
+    <a href="/compose">Create Post</a>
+    </section>
+
+<section>
+
+<h2>Your Posts</h2>
+    <div class="posts-container">
+        <% if (posts.length === 0) { %>
+        <p>No posts yet...</p>
+        <% } else { %>
+        <% posts.forEach(function(post) { %>
+            <div class="post-card">
+            <h3><%= post.title %></h3>
+            <p><%= post.content %></p>
+            </div>
+        <% }) %>
+    <% } %>
+    </div>
+</section>
+
+</main>
+
+</body>
+</html>

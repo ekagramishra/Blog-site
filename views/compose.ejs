@@ -1,0 +1,39 @@
+<body class="compose-page">
+  <div class="compose-wrapper">
+    <div class="compose-box">
+      <h1>Create New Post</h1>
+      <form action="/compose" method="POST">
+        <!-- Title -->
+        <div class="form-group">
+          <label>Title</label>
+          <input 
+            type="text"
+            name="title"
+            maxlength="20"
+            placeholder="Enter post title..."
+            required
+          >
+          <small>Max 20 characters</small>
+        </div>
+
+        <!-- Description -->
+        <div class="form-group">
+          <label>Description</label>
+          <textarea
+            name="content"
+            maxlength="100"
+            rows="5"
+            placeholder="Write your thoughts..."
+            required
+          ></textarea>
+          <small>Max 100 characters</small>
+        </div>
+
+        <!-- Button -->
+        <button type="submit" class="save-btn">
+          Save Post
+        </button>
+      </form>
+    </div>
+  </div>
+</body>
